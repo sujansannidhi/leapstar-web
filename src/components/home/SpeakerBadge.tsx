@@ -5,7 +5,7 @@ import { SpeakerPhoto } from "@/components/ui/SpeakerPhoto";
 import { StarStroke } from "@/components/brand/StarStroke";
 import type { EventView } from "@/lib/schedule";
 
-/** "Christyl C. Johnson, Ph.D." -> "Christyl C. Johnson" for the big name. */
+/** "Jane Doe, Ph.D." -> "Jane Doe" for the big name. */
 const shortName = (name: string) => name.replace(/,.*$/, "");
 
 interface Props {

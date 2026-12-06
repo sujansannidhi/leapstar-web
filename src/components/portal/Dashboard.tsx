@@ -175,8 +175,8 @@ export function Dashboard({ sessions, next }: { sessions: PortalSession[]; next:
                 <h2 id="sessions-title" className="h2">
                   My sessions
                 </h2>
-                <Link href="/events/archive" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
-                  All past sessions <ArrowRight aria-hidden size={18} />
+                <Link href="/events" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
+                  Upcoming sessions <ArrowRight aria-hidden size={18} />
                 </Link>
               </div>
               {active ? (

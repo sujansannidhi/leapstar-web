@@ -43,36 +43,6 @@ export const clubs = [
   },
 ];
 
-/**
- * Organizations students have met. Logos are each organization's own mark
- * (Wikimedia Commons or the organization's website).
- *
- * permissionGranted: set to false for any organization that has not agreed to its
- * logo being shown. The site then shows the name as plain text instead.
- * TODO(content): written permission from each organization.
- */
-export interface Organization {
-  name: string;
-  logo?: string;
-  mark?: "square" | "wide" | "badge";
-  permissionGranted: boolean;
-}
-export const organizations: Organization[] = [
-  { name: "MTX Group", logo: "/logos/mtx.svg", mark: "wide", permissionGranted: true },
-  { name: "NASA", logo: "/logos/nasa.svg", mark: "square", permissionGranted: true },
-  { name: "iCode", logo: "/logos/icode.png", mark: "wide", permissionGranted: true },
-  { name: "Frisco Police Department", logo: "/logos/frisco-police.svg", mark: "badge", permissionGranted: true },
-  { name: "Frisco Fire Department", logo: "/logos/frisco-fire.png", mark: "badge", permissionGranted: true },
-  { name: "Zenergy", logo: "/logos/zenergy.png", mark: "wide", permissionGranted: true },
-  { name: "Meridan Zerner Integrative Nutrition", logo: "/logos/mzin.png", mark: "square", permissionGranted: true },
-  { name: "CONTI Capital", logo: "/logos/conti-capital.png", mark: "wide", permissionGranted: true },
-  { name: "UBS", logo: "/logos/ubs.svg", mark: "wide", permissionGranted: true },
-  { name: "McDonald's", logo: "/logos/mcdonalds.svg", mark: "square", permissionGranted: true },
-  { name: "UT Austin", logo: "/logos/ut-austin.svg", mark: "wide", permissionGranted: true },
-  { name: "AT&T Stadium", logo: "/logos/att-stadium.svg", mark: "square", permissionGranted: true },
-  { name: "Microsoft", logo: "/logos/microsoft.svg", mark: "wide", permissionGranted: true },
-];
-
 /** CONTENT-NEEDED: real quotes with permission. Students: first name + grade only. */
 export const testimonials: { id: string; quote: string; who: string; kind: "student" | "parent" | "speaker" }[] = [
   { id: "t1", kind: "parent", quote: "[QUOTE: parent, 1–2 sentences about a specific session]", who: "[Parent first name], parent of a [grade] grader" },

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Leapstar",
   },
   description:
-    "Building Great Mindsets. Leapstar brings students in grades 3–12 face to face with police chiefs, NASA leaders, founders and more. A student mentorship nonprofit based in Frisco, Texas.",
+    "Building Great Mindsets. Leapstar brings students in grades 3–12 face to face with the people who do the jobs. A student mentorship nonprofit based in Frisco, Texas.",
   openGraph: { siteName: "Leapstar", type: "website", locale: "en_US" },
   icons: { icon: "/brand/logo-star.png" },
 };

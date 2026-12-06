@@ -42,38 +42,3 @@ export const team: Person[] = [
 
 /** Kept under the old name so existing imports keep working. */
 export const leadership = team;
-
-/**
- * Board of directors. The board is about to change: swap names here and nothing else needs editing.
- * TODO(content): the final board list. Every current entry is flagged for review.
- */
-export const board: Person[] = [
-  {
-    id: "vish-annam",
-    name: "Vish Annam",
-    role: "CEO, Hathority",
-    headshot: { src: "/photos/people/vish-annam.jpg", alt: "Headshot of Vish Annam" },
-    reviewNote: "Confirm he stays on the new board.",
-  },
-  {
-    id: "arun-amaram",
-    name: "Dr. Arun Amaram",
-    role: "Pediatrics, Neonatal-Perinatal Medicine",
-    headshot: { src: "/photos/people/arun-amaram.jpg", alt: "Headshot of Dr. Arun Amaram" },
-    reviewNote: "His description was questioned in the Dec 2026 meeting. Confirm the wording with him.",
-  },
-  {
-    id: "anoop-goyal",
-    name: "Anoop Goyal",
-    role: "CEO, DigitalPlusSolutions; CEO, NetworkCounts",
-    headshot: { src: "/photos/people/anoop-goyal.jpg", alt: "Headshot of Anoop Goyal" },
-    reviewNote: "Confirm he stays on the new board.",
-  },
-  {
-    id: "kiran-board",
-    name: "Kiran Dhanalakoti",
-    role: "Founder and CEO, Leapstar",
-    headshot: { src: "/photos/people/kiran-dhanalakoti-board.jpg", alt: "Headshot of Kiran Dhanalakoti" },
-    reviewNote: "Confirm the fourth board seat.",
-  },
-];

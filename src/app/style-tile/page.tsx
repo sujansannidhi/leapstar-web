@@ -11,7 +11,7 @@ import { EventPass } from "@/components/events/EventPass";
 import { EmptyPass } from "@/components/events/EmptyPass";
 import { NotifyForm } from "@/components/events/NotifyForm";
 import { SpeakerCard } from "@/components/speakers/SpeakerCard";
-import { speakerById, speakers } from "@/data/speakers";
+import { speakers } from "@/data/speakers";
 import { stats } from "@/data/stats";
 import { getSchedule } from "@/lib/schedule";
 
@@ -67,7 +67,7 @@ export default async function StyleTile() {
         id: "sample-panel",
         title: "[SAMPLE] Three ways to run a business",
         status: "enrolling" as const,
-        speakers: ["das-nobel", "abid-abedi", "saman-samii"].flatMap((id) => speakerById.get(id) ?? []),
+        speakers: speakers.slice(0, 3),
         description: "[SAMPLE COPY] Used here to review the 3+ speaker \"Panel\" layout.",
       }
     : undefined;
@@ -164,8 +164,7 @@ export default async function StyleTile() {
             <div>
               <p className="mb-2 text-[13px] text-ink-muted">body-l · Poppins 400</p>
               <p className="body-l max-w-[52ch]">
-                Christyl C. Johnson, Ph.D., a former Deputy Associate Administrator at NASA, met Leapstar students at the MTX
-                Group office to talk about space and innovation.
+                Leapstar puts students in a room with the people who do the jobs. Mentorship sessions in Frisco, Texas.
               </p>
             </div>
             <div>

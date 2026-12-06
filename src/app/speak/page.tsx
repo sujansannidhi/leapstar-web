@@ -8,7 +8,6 @@ import { Section } from "@/components/pages/Section";
 import { SpeakForm } from "@/components/forms/SpeakForm";
 import { ButtonLink } from "@/components/ui/Button";
 import { Magnetic } from "@/components/ui/Magnetic";
-import { organizations } from "@/data/programs";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -37,7 +36,7 @@ export default function SpeakPage() {
       <PageHeader
         kicker="For professionals and companies"
         title="Spend two hours with students who want to do your job."
-        intro="Leapstar speakers so far include the Frisco Police chief, a Frisco Fire battalion chief, a former NASA deputy associate administrator, founders and a UBS wealth manager. You bring the story. We bring the room and the students."
+        intro="You bring the story. We bring the room and the students."
       >
         <Magnetic>
           <ButtonLink href="#speak-form">Tell us about you</ButtonLink>
@@ -107,14 +106,13 @@ export default function SpeakPage() {
       </section>
 
       <section id="partner" aria-labelledby="partner-title" className="on-dark page-x section-y scroll-mt-20 bg-navy-900 text-white">
-        <Reveal className="mx-auto grid max-w-[1360px] gap-12 lg:grid-cols-2 lg:gap-20">
+        <Reveal className="mx-auto max-w-[1360px]">
           <div data-reveal-item>
             <h2 id="partner-title" className="h1 max-w-[16ch]">
               Partners and sponsors
             </h2>
             <p className="body-l mt-5 max-w-[50ch] text-sky-100/85">
-              MTX Group hosted Leapstar students at its office for a session with Dr. Christyl Johnson. Companies can host a field
-              trip like that, sponsor a session, or both.
+              Companies can host a field trip at their office, sponsor a session, or both.
             </p>
             <p className="mt-4 max-w-[50ch] text-sky-100/70">[PARTNER DETAILS NEEDED: what sponsorship covers and how to start.]</p>
             <div className="mt-9">
@@ -122,16 +120,6 @@ export default function SpeakPage() {
                 Email the team
               </ButtonLink>
             </div>
-          </div>
-          <div data-reveal-item>
-            <h3 className="label text-teal-400">Students have met people from</h3>
-            <ul className="mt-6 grid grid-cols-2 pt-px pl-px sm:grid-cols-3">
-              {organizations.map((o) => (
-                  <li key={o.name} className="-mt-px -ml-px flex min-h-24 items-center justify-center border border-white/15 p-4 text-center font-display text-[17px] font-medium leading-tight text-sky-100/90">
-                    {o.name}
-                  </li>
-                ))}
-            </ul>
           </div>
         </Reveal>
       </section>

@@ -7,7 +7,7 @@ const reviewCopy = Boolean(process.env.VERCEL) && !(process.env.VERCEL_PROJECT_P
 export default function robots(): MetadataRoute.Robots {
   if (reviewCopy) return { rules: { userAgent: "*", disallow: "/" } };
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/style-tile", "/admin", "/dashboard", "/recordings/", "/sign-in", "/sign-up", "/onboarding", "/students", "/library"] },
+    rules: { userAgent: "*", allow: "/", disallow: ["/style-tile", "/admin", "/dashboard", "/recordings/", "/sign-in", "/sign-up", "/onboarding", "/students"] },
     sitemap: `${site.url}/sitemap.xml`,
   };
 }

@@ -19,7 +19,6 @@ export const site = {
 export const mainNav = [
   { label: "Events", href: "/events" },
   { label: "Pathways", href: "/pathways" },
-  { label: "Speakers", href: "/speakers" },
   { label: "About", href: "/about" },
   { label: "Speak with us", href: "/speak" },
 ] as const;
@@ -29,8 +28,6 @@ export const footerNav = [
     title: "Programs",
     links: [
       { label: "Upcoming sessions", href: "/events" },
-      { label: "Past sessions", href: "/events/archive" },
-      { label: "Meet the speakers", href: "/speakers" },
       { label: "Nine pathways", href: "/pathways" },
       { label: "Field trips", href: "/pathways#field-trips" },
       { label: "Gallery", href: "/moments" },

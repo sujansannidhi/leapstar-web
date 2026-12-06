@@ -87,7 +87,6 @@ export default function PathwaysPage() {
         line="Every event lists its grades, the speaker and whether it's open or by invitation."
         href="/events"
         cta="See upcoming sessions"
-        secondary={{ href: "/speakers", label: "Meet the speakers" }}
       />
     </main>
   );

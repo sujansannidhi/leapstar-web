@@ -1,14 +1,5 @@
-import Link from "next/link";
 import type { Speaker } from "@/data/types";
 import { SpeakerPhoto } from "@/components/ui/SpeakerPhoto";
-
-function BioLink({ s }: { s: Speaker }) {
-  return (
-    <Link href={`/speakers/${s.id}`} className="mt-4 inline-flex min-h-11 items-center font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
-      Read the bio<span className="sr-only">: {s.name}</span>
-    </Link>
-  );
-}
 
 function Topic({ topic }: { topic: string }) {
   return (
@@ -40,7 +31,6 @@ export function SpeakerStrip({ speakers }: { speakers: Speaker[] }) {
             {s.org ? `, ${s.org}` : ""}
           </p>
           <Topic topic={s.topic} />
-          <BioLink s={s} />
         </div>
       </div>
     );
@@ -60,7 +50,6 @@ export function SpeakerStrip({ speakers }: { speakers: Speaker[] }) {
               {s.org ? `, ${s.org}` : ""}
             </p>
             <Topic topic={s.topic} />
-            <BioLink s={s} />
           </li>
         ))}
       </ul>

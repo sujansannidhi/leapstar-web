@@ -23,7 +23,7 @@ export function Hero({ next, logo }: { next?: EventView; logo?: { src: string; n
                 Building Great Mindsets
               </h1>
               <p data-hero-rest className="body-l mt-8 max-w-[44ch] text-sky-100">
-                Leapstar puts students in a room with the people who do the jobs: a police chief, a NASA leader, founders. Mentorship sessions in Frisco, Texas, for grades 3 to 12 and college.
+                Leapstar puts students in a room with the people who do the jobs. Mentorship sessions in Frisco, Texas, for grades 3 to 12 and college.
               </p>
               <div data-hero-rest className="mt-9 grid gap-3 sm:flex sm:items-center">
                 <ButtonLink href={next ? `/events/${next.id}` : "/events"} variant="on-dark">

@@ -11,7 +11,7 @@ import { mainNav, site } from "@/data/site";
 import { usePortal } from "@/lib/portal";
 
 /** Pages whose first screen is dark, so the header starts in white. */
-const DARK_TOP = new Set(["/", "/library"]);
+const DARK_TOP = new Set(["/"]);
 const DARK_TOP_RE = /^\/speakers\/[^/]+$/;
 
 export function SiteHeader() {

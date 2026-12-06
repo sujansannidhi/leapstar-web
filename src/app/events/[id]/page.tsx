@@ -124,7 +124,7 @@ async function EventContent({ params }: { params: PageProps<"/events/[id]">["par
       {/* Poster + pass details. Visible at first paint: no reveal on date, venue, status or the button. */}
       <section aria-labelledby="event-title" className="page-x bg-white pt-28 pb-16 md:pt-36 md:pb-24">
         <div className="mx-auto max-w-[1360px]">
-          <Link href={past ? "/events/archive" : "/events"} className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-blue-700 underline-offset-4 hover:underline">
+          <Link href="/events" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-blue-700 underline-offset-4 hover:underline">
             <ArrowLeft aria-hidden size={18} />
             {past ? "Past sessions" : "Upcoming sessions"}
           </Link>

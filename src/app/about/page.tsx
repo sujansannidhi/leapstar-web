@@ -4,7 +4,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { ClosingCta } from "@/components/pages/ClosingCta";
 import { PersonCard } from "@/components/pages/PersonCard";
 import { Section } from "@/components/pages/Section";
-import { board, leadership } from "@/data/people";
+import { leadership } from "@/data/people";
 import { stats } from "@/data/stats";
 
 export const metadata: Metadata = {
@@ -19,15 +19,13 @@ export default function AboutPage() {
       <PageHeader
         kicker="About"
         title="The bridge between the classroom and the people who do the jobs."
-        intro="Leapstar is a student mentorship nonprofit in Frisco, Texas. Since December 2024 it has brought students in grades 3–12, and college students, face to face with a police chief, a fire battalion chief, a NASA leader, founders and a wealth manager."
+        intro="Leapstar is a student mentorship nonprofit in Frisco, Texas. Since December 2024 it has brought students in grades 3–12, and college students, face to face with working professionals."
       />
 
       <Section id="story" title="Why Leapstar exists" split>
         <div className="body-l grid max-w-[60ch] gap-6">
           <p>
-            A student can read about a job for years and never meet anyone who does it. Leapstar puts that person in the room:
-            Chief David Shilson of the Frisco Police Department on stress and resilience, Battalion Chief Kevin Haines of Frisco
-            Fire on teamwork, Christyl C. Johnson, Ph.D., formerly of NASA, on space and innovation.
+            A student can read about a job for years and never meet anyone who does it. Leapstar puts that person in the room.
           </p>
           <p>
             Most sessions happen in Frisco, Texas, and most are by invitation. Students also read and discuss books in the
@@ -65,14 +63,6 @@ export default function AboutPage() {
         <div className="grid gap-12 md:grid-cols-3 md:gap-8">
           {leadership.map((p) => (
             <PersonCard key={p.id} person={p} />
-          ))}
-        </div>
-      </Section>
-
-      <Section id="board" title="Board of directors">
-        <div className="grid gap-4 sm:grid-cols-2">
-          {board.map((p) => (
-            <PersonCard key={p.id} person={p} size="sm" />
           ))}
         </div>
       </Section>
