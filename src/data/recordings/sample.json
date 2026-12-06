@@ -1,0 +1,72 @@
+{
+  "eventId": "sample",
+  "sample": true,
+  "_note": "SAMPLE DATA so the player can be reviewed. Real files are generated per session by the recording agent and must follow this exact shape.",
+  "title": "Sample recording",
+  "durationSeconds": 5400,
+  "video": null,
+  "slides": null,
+  "keyMoments": [
+    {
+      "at": 0,
+      "label": "Sample key moment: welcome and icebreaker"
+    },
+    {
+      "at": 420,
+      "label": "Sample key moment: the speaker's story"
+    },
+    {
+      "at": 1260,
+      "label": "Sample key moment: the first big lesson"
+    },
+    {
+      "at": 2280,
+      "label": "Sample key moment: a quote worth writing down"
+    },
+    {
+      "at": 3300,
+      "label": "Sample key moment: advice for students"
+    },
+    {
+      "at": 4320,
+      "label": "Sample key moment: student questions"
+    }
+  ],
+  "transcript": [
+    {
+      "at": 0,
+      "speaker": "Host",
+      "text": "[Sample transcript line] The host welcomes everyone and runs the icebreaker."
+    },
+    {
+      "at": 420,
+      "speaker": "Speaker",
+      "text": "[Sample transcript line] The speaker introduces themselves and how they started."
+    },
+    {
+      "at": 1260,
+      "speaker": "Speaker",
+      "text": "[Sample transcript line] The speaker explains the first lesson of the session."
+    },
+    {
+      "at": 2280,
+      "speaker": "Speaker",
+      "text": "[Sample transcript line] A quote students may want to come back to."
+    },
+    {
+      "at": 3300,
+      "speaker": "Speaker",
+      "text": "[Sample transcript line] Practical advice for students in the room."
+    },
+    {
+      "at": 4320,
+      "speaker": "Student",
+      "text": "[Sample transcript line] A student asks the first question."
+    },
+    {
+      "at": 4380,
+      "speaker": "Speaker",
+      "text": "[Sample transcript line] The speaker answers."
+    }
+  ]
+}

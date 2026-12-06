@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Student photos held until permission is recorded. Never commit these.
+/content-hold/
