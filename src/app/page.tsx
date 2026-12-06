@@ -39,7 +39,7 @@ export default async function Home() {
       ) : null}
       <Hero next={next} logo={logo} />
       <PlayUpcoming events={upcoming} />
-      <PlayLogos speakers={pastSpeakers} />
+      <PlayLogos sessions={past.filter((e) => (e.kind ?? "mentorship") === "mentorship").slice(0, 8)} speakerCount={pastSpeakers.length} />
       {flags.library ? <LibraryTeaser /> : null}
       <NineWays />
       {flags.gallery ? <MomentsStrip /> : null}

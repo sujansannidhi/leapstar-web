@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/ssr";
 import { organizations, type Organization } from "@/data/programs";
-import type { Speaker } from "@/data/types";
-import { SpeakerPhoto } from "@/components/ui/SpeakerPhoto";
+import type { EventView } from "@/lib/schedule";
+import { ArchiveCard } from "@/components/events/ArchiveCard";
 
 type Org = Organization;
 
@@ -44,8 +44,8 @@ function Row({ items, reverse, dur }: { items: Org[]; reverse?: boolean; dur: st
   );
 }
 
-/** Two rows of logos gliding in opposite directions (pause on hover), then the past speakers' faces. */
-export function PlayLogos({ speakers }: { speakers: Speaker[] }) {
+/** Two rows of logos gliding in opposite directions (pause on hover), then the latest past sessions as flyer tiles. */
+export function PlayLogos({ sessions, speakerCount }: { sessions: EventView[]; speakerCount: number }) {
   const half = Math.ceil(organizations.length / 2);
   return (
     <section aria-labelledby="met-title" className="relative overflow-hidden bg-white pb-[clamp(80px,9vw,140px)]">
@@ -65,32 +65,24 @@ export function PlayLogos({ speakers }: { speakers: Speaker[] }) {
         <Row items={organizations.slice(half)} dur="50s" reverse />
       </div>
 
-      <div className="page-x mt-14">
-        <div className="mx-auto flex max-w-[1360px] flex-col items-center gap-5">
-          <h3 className="h3">Meet the speakers</h3>
-          <ul className="flex flex-wrap justify-center -space-x-3 [&_[role=img]]:bg-sky-100">
-            {speakers.map((s, i) => (
-              <li
-                key={s.id}
-                className="relative transition-transform duration-300 ease-ui hover:z-20 hover:-translate-y-2 hover:scale-110 focus-within:z-20"
-                style={{ zIndex: speakers.length - i }}
-              >
-                <Link href={`/speakers/${s.id}`} className="block rounded-full" title={s.name}>
-                  <SpeakerPhoto speaker={s} sizes="64px" className="size-14 border-4 border-white shadow-md md:size-16" />
-                  <span className="sr-only">
-                    {s.name}, {s.title}
-                    {s.org ? `, ${s.org}` : ""}
-                  </span>
-                </Link>
+      <div className="page-x mt-16">
+        <div className="mx-auto max-w-[1360px]">
+          <h3 className="h1">Past mentorship sessions</h3>
+          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {sessions.map((e) => (
+              <li key={e.id} className="flex rounded-lg border border-sky-200">
+                <ArchiveCard event={e} />
               </li>
             ))}
           </ul>
-          <Link
-            href="/speakers"
-            className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2"
-          >
-            Meet all {speakers.length} speakers <ArrowRight aria-hidden size={18} />
-          </Link>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+            <Link href="/events/archive" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
+              All past sessions <ArrowRight aria-hidden size={18} />
+            </Link>
+            <Link href="/speakers" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
+              Meet all {speakerCount} speakers <ArrowRight aria-hidden size={18} />
+            </Link>
+          </div>
         </div>
       </div>
     </section>
