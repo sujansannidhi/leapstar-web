@@ -150,15 +150,6 @@ export const speakerProfiles: Record<string, SpeakerProfile> = {
       "The Kumars established a scholarship endowment at East Texas A&M University's College of Business.",
     ],
   },
-  // TODO(content): bio from Carlos. These two facts come from the old site's event listing and the Leapstar library.
-  "carlos-vaz": {
-    logo: { src: "/logos/conti-capital.png", name: "CONTI Capital" },
-    glance: [
-      { label: "Now", text: "CEO of CONTI Capital." },
-      { label: "Also", text: "Picks a book every week in The CONTI Pulse. The Leapstar library carries his picks." },
-    ],
-    links: [{ kind: "org", label: "CONTI Capital", url: "https://conticapital.com/" }],
-  },
   "asha-kangralkar": {
     glance: [
       { label: "Now", text: "Co-Founder and Managing Partner of Starcore Capital, a Dallas-area multifamily real estate investment firm." },

@@ -35,7 +35,7 @@ export const volunteerRoles = [
 export const sampleClassmates = ["Sample student A", "Sample student B", "Sample student C", "Sample student D", "Sample student E", "Sample student F"];
 
 /** Sessions the dashboard pre-fills so it can be reviewed before attendance is recorded. */
-export const sampleAttendedIds = ["idea-to-business-2026-12-05", "carlos-vaz-2026-11-21", "business-entrepreneurship-andy-kumar"];
+export const sampleAttendedIds = ["idea-to-business-2026-12-05", "business-entrepreneurship-andy-kumar"];
 
 /** After this many sessions a student is flagged for a reward (admin view only, behind flags.loyalty). */
 export const REWARD_AFTER = 5;
@@ -77,7 +77,7 @@ export interface DirectoryStudent {
 export const sampleStudents: DirectoryStudent[] = [
   { id: "s1", name: "Sample Student A", grade: "11", school: "Sample High School", bio: "Sample bio. Building a small online store and learning how pricing works.", interests: ["Entrepreneurship", "Investing & finance"], attended: ["idea-to-business-2026-12-05", "carlos-vaz-2026-11-21"], banner: "blue" },
   { id: "s2", name: "Sample Student B", grade: "10", school: "Sample High School", bio: "Sample bio. Interested in how AI tools are built.", interests: ["AI & technology", "Space & science"], attended: ["idea-to-business-2026-12-05"], banner: "teal" },
-  { id: "s3", name: "Sample Student C", grade: "12", school: "Sample Academy", bio: "Sample bio. Wants to study medicine.", interests: ["Medicine & health", "Leadership"], attended: ["carlos-vaz-2026-11-21", "business-entrepreneurship-andy-kumar"], banner: "star" },
+  { id: "s3", name: "Sample Student C", grade: "12", school: "Sample Academy", bio: "Sample bio. Wants to study medicine.", interests: ["Medicine & health", "Leadership"], attended: ["business-entrepreneurship-andy-kumar"], banner: "star" },
   { id: "s4", name: "Sample Student D", grade: "9", school: "Sample Academy", bio: "Sample bio. On the debate team.", interests: ["Public speaking", "Law"], attended: ["business-entrepreneurship-andy-kumar"], banner: "navy" },
   { id: "s5", name: "Sample Student E", grade: "College", school: "Sample University", bio: "Sample bio. Studying finance and mentoring younger students.", interests: ["Investing & finance", "Real estate"], attended: ["idea-to-business-2026-12-05", "business-entrepreneurship-andy-kumar"], banner: "sky" },
   { id: "s6", name: "Sample Student F", grade: "11", school: "Sample High School", bio: "Sample bio. Volunteers at the welcome table.", interests: ["Public service", "Leadership"], attended: ["carlos-vaz-2026-11-21"], banner: "blue" },

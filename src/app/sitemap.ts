@@ -3,7 +3,7 @@ import { events } from "@/data/events";
 import { site } from "@/data/site";
 import { speakers } from "@/data/speakers";
 
-const PAGES = ["", "/events", "/events/archive", "/speakers", "/library", "/moments", "/pathways", "/about", "/speak", "/join", "/faq", "/contact", "/privacy", "/childrens-privacy", "/terms", "/cookies", "/acceptable-use"];
+const PAGES = ["", "/events", "/events/archive", "/speakers", "/moments", "/pathways", "/about", "/speak", "/join", "/faq", "/contact", "/privacy", "/childrens-privacy", "/terms", "/cookies", "/acceptable-use"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

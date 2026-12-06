@@ -18,7 +18,7 @@ export type Access = "open" | "invitation" | "full";
 
 /** Placeholder until a real, consented photo exists. */
 export interface Placeholder {
-  placeholder: string; // e.g. "[HEADSHOT: Carlos Vaz]"
+  placeholder: string; // e.g. "[HEADSHOT: Speaker Name]"
 }
 export interface Photo {
   src: string;

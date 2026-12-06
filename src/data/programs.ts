@@ -65,7 +65,6 @@ export const organizations: Organization[] = [
   { name: "Frisco Fire Department", logo: "/logos/frisco-fire.png", mark: "badge", permissionGranted: true },
   { name: "Zenergy", logo: "/logos/zenergy.png", mark: "wide", permissionGranted: true },
   { name: "Meridan Zerner Integrative Nutrition", logo: "/logos/mzin.png", mark: "square", permissionGranted: true },
-  { name: "CONTI Capital", logo: "/logos/conti-capital.png", mark: "wide", permissionGranted: true },
   { name: "UBS", logo: "/logos/ubs.svg", mark: "wide", permissionGranted: true },
   { name: "McDonald's", logo: "/logos/mcdonalds.svg", mark: "square", permissionGranted: true },
   { name: "UT Austin", logo: "/logos/ut-austin.svg", mark: "wide", permissionGranted: true },

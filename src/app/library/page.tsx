@@ -26,7 +26,11 @@ const TONE = {
 const Sample = () =>
   podcastsSample ? <span className="rounded-sm bg-[#FFF4D6] px-2 py-1 align-middle font-sans text-[12px] font-semibold tracking-normal text-[#7A5200] normal-case">Sample picks</span> : null;
 
+import { notFound } from "next/navigation";
+import { flags } from "@/data/flags";
+
 export default function LibraryPage() {
+  if (!flags.library) notFound();
   const club = clubs.find((c) => c.id === "book-club");
   return (
     <main>

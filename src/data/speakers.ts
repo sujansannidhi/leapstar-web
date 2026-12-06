@@ -55,17 +55,6 @@ export const speakers: Speaker[] = [
   { id: "saman-samii", name: "Saman Samii", title: "VP, Wealth Management", org: "UBS", topic: "Wealth Management", headshot: head("saman-samii", "Saman Samii"), permissionGranted: true },
   { id: "andy-kumar", name: "Andy Kumar", title: "Franchise Owner", org: "McDonald's", topic: "Entrepreneurship", headshot: head("andy-kumar", "Andy Kumar"), permissionGranted: true },
   {
-    id: "carlos-vaz",
-    name: "Carlos Vaz",
-    title: "CEO",
-    org: "CONTI Capital",
-    // TODO(content): the topic Carlos spoke about on Nov 21. This line comes from the old site's event listing.
-    topic: "From humble beginnings in Brazil to CEO",
-    // TODO(content): headshot file for Carlos Vaz.
-    headshot: { placeholder: "[HEADSHOT: Carlos Vaz]" },
-    permissionGranted: true,
-  },
-  {
     id: "asha-kangralkar",
     name: "Asha Kangralkar",
     title: "Founder",
