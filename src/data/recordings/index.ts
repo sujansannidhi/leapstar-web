@@ -1,5 +1,6 @@
 import sample from "./sample.json";
 import ideaToBusiness from "./idea-to-business-2026-12-05.json";
+import carlosVaz from "./carlos-vaz-2026-11-21.json";
 import andyKumar from "./business-entrepreneurship-andy-kumar.json";
 
 /**
@@ -36,7 +37,7 @@ export interface Recording {
 /** While true, sessions with no real recording show the sample player (clearly labelled) so the layout can be reviewed. Set to false before launch. */
 export const SHOW_SAMPLE_RECORDING = true;
 
-const all = [ideaToBusiness, andyKumar] as Recording[];
+const all = [ideaToBusiness, carlosVaz, andyKumar] as Recording[];
 export const recordings = new Map(all.map((r) => [r.eventId, r]));
 export const sampleRecording = sample as unknown as Recording;
 

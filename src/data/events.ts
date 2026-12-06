@@ -69,6 +69,22 @@ export const events: LeapstarEvent[] = [
     signupUrl: "/events/idea-to-business-2026-12-05#signup",
   },
   {
+    id: "carlos-vaz-2026-11-21",
+    title: "A session with Carlos Vaz",
+    start: "2026-11-21T14:00",
+    end: "2026-11-21T16:00",
+    venue: { name: "Conference Room 1", address: "12800 Westridge Blvd, Frisco, TX 75035" },
+    grades: ["9-12", "college"],
+    pathway: "speaking",
+    access: "invitation",
+    poster: { placeholder: "[FLYER: Carlos Vaz session]" },
+    // TODO(content): the session's real title and the grades it was for.
+    flyerCopy: { series: "Founder Talks", headline: "From Brazil to CEO.", subline: "With the CEO of CONTI Capital" },
+    description: "Carlos Vaz, CEO of CONTI Capital, on coming from Brazil with humble beginnings and building a company.",
+    speakerIds: ["carlos-vaz"],
+    signupUrl: "/events/carlos-vaz-2026-11-21",
+  },
+  {
     id: "business-entrepreneurship-andy-kumar",
     title: "Business and entrepreneurship with Andy Kumar",
     start: "2026-10-31T12:00",
