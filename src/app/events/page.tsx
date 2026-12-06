@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { CalendarPlus } from "@phosphor-icons/react/ssr";
+import { ArrowRight, CalendarPlus } from "@phosphor-icons/react/ssr";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Reveal } from "@/components/motion/Reveal";
 import { EventPass } from "@/components/events/EventPass";
 import { EmptyPass } from "@/components/events/EmptyPass";
-import { PastSpeakersStrip } from "@/components/events/PastSpeakersStrip";
+import Link from "next/link";
+import { ArchiveCard } from "@/components/events/ArchiveCard";
 import { ButtonLink } from "@/components/ui/Button";
 import { getSchedule } from "@/lib/schedule";
-import { getSpeakerLists } from "@/lib/speakers";
 
 export const metadata: Metadata = {
   title: "Events",
@@ -16,7 +16,8 @@ export const metadata: Metadata = {
 };
 
 export default async function EventsPage() {
-  const [{ upcoming }, { past: pastSpeakers }] = await Promise.all([getSchedule(), getSpeakerLists()]);
+  const { upcoming, past } = await getSchedule();
+  const sessions = past.filter((e) => (e.kind ?? "mentorship") === "mentorship");
 
   return (
     <main>
@@ -63,13 +64,27 @@ export default async function EventsPage() {
         <div className="mx-auto max-w-[1360px]">
           <Reveal className="mb-10 grid gap-4 md:mb-12">
             <h2 id="past-title" className="h1">
-              Past speakers
+              Past mentorship sessions
             </h2>
             <p className="max-w-[60ch] text-ink-muted">
-              Everyone Leapstar students have met so far. Open a speaker to read their bio before you write your questions.
+              Every session Leapstar students have had so far. Open one to see who spoke and what it was about.
             </p>
           </Reveal>
-          <PastSpeakersStrip speakers={pastSpeakers} />
+          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {sessions.map((e) => (
+              <li key={e.id} className="flex">
+                <ArchiveCard event={e} />
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+            <Link href="/events/archive" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
+              Field trips and clubs <ArrowRight aria-hidden size={18} />
+            </Link>
+            <Link href="/speakers" className="inline-flex min-h-11 items-center gap-2 font-semibold text-blue-700 underline decoration-1 underline-offset-4 hover:decoration-2">
+              Meet the speakers <ArrowRight aria-hidden size={18} />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

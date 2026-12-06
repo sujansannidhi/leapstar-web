@@ -57,12 +57,12 @@ export const speakers: Speaker[] = [
   {
     id: "carlos-vaz",
     name: "Carlos Vaz",
-    title: "CEO",
+    title: "Founder and CEO",
     org: "CONTI Capital",
     // TODO(content): the topic Carlos spoke about on Nov 21. This line comes from the old site's event listing.
     topic: "From humble beginnings in Brazil to CEO",
-    // TODO(content): headshot file for Carlos Vaz.
-    headshot: { placeholder: "[HEADSHOT: Carlos Vaz]" },
+    // Headshot from his LinkedIn profile photo. TODO(content): a full-size file from Carlos or CONTI Capital.
+    headshot: head("carlos-vaz", "Carlos Vaz"),
     permissionGranted: true,
   },
   {
